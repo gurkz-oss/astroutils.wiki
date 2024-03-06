@@ -8,12 +8,12 @@ don't see your provider? [submit a request for us to add one](https://github.com
 
 ### umami
 
-#### step 1: install the package
+**step 1: install the package**
 ```sh
 pnpm add @astroutils/analytics
 ```
 
-#### step 2: import it into your layour
+**step 2: import it into your layout**
 
 ```astro
 ---
@@ -25,4 +25,4 @@ import { Analytics } from "@astroutils/analytics/umami";
 <Analytics host="the url to the script" websiteId="your website id" />
 ```
 
-#### you're done!
+**you're done! congrats! 🎉**
